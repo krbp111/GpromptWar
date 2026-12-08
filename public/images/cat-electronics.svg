@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgElec" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091024"/>
+      <stop offset="55%" stop-color="#111C3A"/>
+      <stop offset="100%" stop-color="#0B2447"/>
+    </linearGradient>
+    <linearGradient id="screenAurora" x1="160" y1="100" x2="460" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#42BDEB"/>
+      <stop offset="50%" stop-color="#A66BFA"/>
+      <stop offset="100%" stop-color="#42DCC5"/>
+    </linearGradient>
+    <filter id="glowElec" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#42BDEB" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgElec)"/>
+  <circle cx="300" cy="210" r="180" fill="#42BDEB" fill-opacity="0.12"/>
+  <circle cx="610" cy="240" r="140" fill="#A66BFA" fill-opacity="0.12"/>
+  <!-- AI Ultrabook Laptop -->
+  <g filter="url(#glowElec)">
+    <rect x="145" y="95" width="330" height="215" rx="16" fill="#0F172A" stroke="#334155" stroke-width="4"/>
+    <rect x="160" y="110" width="300" height="185" rx="10" fill="url(#screenAurora)"/>
+    <path d="M160 220C240 165 340 245 460 170V295H160V220Z" fill="#0F172A" fill-opacity="0.25"/>
+    <!-- Laptop Base -->
+    <path d="M110 310H510L535 336C535 342 529 346 520 346H100C91 346 85 342 85 336L110 310Z" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+    <rect x="270" y="316" width="80" height="8" rx="4" fill="#42BDEB" fill-opacity="0.6"/>
+  </g>
+  <!-- Wireless ANC Headphones -->
+  <g filter="url(#glowElec)">
+    <path d="M535 225C535 162 575 125 620 125C665 125 705 162 705 225" stroke="#CBD5E1" stroke-width="14" stroke-linecap="round"/>
+    <rect x="515" y="210" width="36" height="82" rx="18" fill="#1E293B" stroke="#42BDEB" stroke-width="3"/>
+    <rect x="689" y="210" width="36" height="82" rx="18" fill="#1E293B" stroke="#42BDEB" stroke-width="3"/>
+  </g>
+  <!-- Flagship Smartphone -->
+  <g filter="url(#glowElec)">
+    <rect x="580" y="218" width="82" height="145" rx="16" fill="#0F172A" stroke="#475569" stroke-width="3"/>
+    <rect x="588" y="228" width="66" height="125" rx="10" fill="url(#screenAurora)"/>
+    <rect x="610" y="232" width="22" height="5" rx="2.5" fill="#0F172A"/>
+  </g>
+</svg>

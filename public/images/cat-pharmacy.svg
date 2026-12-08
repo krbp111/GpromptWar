@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgPharma" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2FCFA"/>
+      <stop offset="55%" stop-color="#E4F7F4"/>
+      <stop offset="100%" stop-color="#D2EEF9"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#42DCC5"/>
+      <stop offset="100%" stop-color="#0E9F8D"/>
+    </linearGradient>
+    <linearGradient id="bottleGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#D9F4F0" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0E6B68" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgPharma)"/>
+  <circle cx="670" cy="95" r="160" fill="#42DCC5" fill-opacity="0.14"/>
+  <circle cx="130" cy="370" r="140" fill="#42BDEB" fill-opacity="0.14"/>
+  <!-- Studio Pedestal -->
+  <rect x="70" y="340" width="660" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.9"/>
+  <!-- Medicine Box -->
+  <g filter="url(#sh)">
+    <rect x="135" y="135" width="160" height="205" rx="18" fill="#FFFFFF"/>
+    <rect x="135" y="135" width="160" height="58" rx="18" fill="url(#tealGrad)"/>
+    <rect x="135" y="175" width="160" height="18" fill="url(#tealGrad)"/>
+    <!-- Medical Cross -->
+    <rect x="205" y="148" width="20" height="34" rx="4" fill="#FFFFFF"/>
+    <rect x="198" y="155" width="34" height="20" rx="4" fill="#FFFFFF"/>
+    <rect x="160" y="218" width="110" height="12" rx="6" fill="#17243B" fill-opacity="0.12"/>
+    <rect x="160" y="242" width="84" height="10" rx="5" fill="#42DCC5" fill-opacity="0.45"/>
+    <rect x="160" y="264" width="96" height="10" rx="5" fill="#17243B" fill-opacity="0.08"/>
+    <rect x="160" y="294" width="54" height="22" rx="11" fill="#E6FAF7"/>
+  </g>
+  <!-- Apothecary Vial / Supplement Bottle -->
+  <g filter="url(#sh)">
+    <rect x="335" y="112" width="130" height="228" rx="28" fill="url(#bottleGlass)" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="362" y="82" width="76" height="34" rx="10" fill="#17243B"/>
+    <rect x="352" y="170" width="96" height="118" rx="14" fill="#FFFFFF"/>
+    <rect x="366" y="188" width="68" height="12" rx="6" fill="#42BDEB"/>
+    <rect x="366" y="212" width="52" height="8" rx="4" fill="#17243B" fill-opacity="0.2"/>
+    <rect x="366" y="228" width="62" height="8" rx="4" fill="#17243B" fill-opacity="0.12"/>
+    <circle cx="400" cy="260" r="14" fill="#42DCC5" fill-opacity="0.2"/>
+    <path d="M394 260H406M400 254V266" stroke="#0E9F8D" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Blister Capsule Pack -->
+  <g filter="url(#sh)" transform="rotate(8 580 230)">
+    <rect x="505" y="140" width="160" height="196" rx="20" fill="#EBF4F8" stroke="#FFFFFF" stroke-width="4"/>
+    <!-- Capsules 2x3 -->
+    <g>
+      <rect x="530" y="166" width="44" height="22" rx="11" fill="#42DCC5"/>
+      <rect x="552" y="166" width="22" height="22" rx="11" fill="#FFFFFF"/>
+      <rect x="594" y="166" width="44" height="22" rx="11" fill="#42BDEB"/>
+      <rect x="616" y="166" width="22" height="22" rx="11" fill="#FFFFFF"/>
+      <rect x="530" y="212" width="44" height="22" rx="11" fill="#FF9854"/>
+      <rect x="552" y="212" width="22" height="22" rx="11" fill="#FFFFFF"/>
+      <rect x="594" y="212" width="44" height="22" rx="11" fill="#42DCC5"/>
+      <rect x="616" y="212" width="22" height="22" rx="11" fill="#FFFFFF"/>
+      <rect x="530" y="258" width="44" height="22" rx="11" fill="#42BDEB"/>
+      <rect x="552" y="258" width="22" height="22" rx="11" fill="#FFFFFF"/>
+      <rect x="594" y="258" width="44" height="22" rx="11" fill="#A66BFA"/>
+      <rect x="616" y="258" width="22" height="22" rx="11" fill="#FFFFFF"/>
+    </g>
+  </g>
+</svg>

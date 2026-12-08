@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #FAF9F6;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F4F2EC;
+  --text-primary: #17243B;
+  --text-secondary: #4B5A73;
+  --text-muted: #76849B;
+  --border-subtle: rgba(23, 36, 59, 0.09);
+  --shadow-card: 0 10px 30px -12px rgba(23, 36, 59, 0.08), 0 2px 6px -1px rgba(23, 36, 59, 0.04);
+
+  --aurora-coral: #FF5B62;
+  --aurora-orange: #FF9854;
+  --aurora-gold: #FFD166;
+  --aurora-turquoise: #42DCC5;
+  --aurora-cyan: #42BDEB;
+  --aurora-violet: #A66BFA;
+}
+
+html.dark {
+  --bg-page: #070D19;
+  --bg-card: #0F172A;
+  --bg-elevated: #162238;
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --shadow-card: 0 14px 36px -12px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  transition: background-color 0.28s ease, color 0.28s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+.aurora-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.aurora-surface {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.aurora-gradient-bg {
+  background: linear-gradient(135deg, #FF5B62 0%, #FF9854 32%, #FFD166 56%, #42DCC5 78%, #42BDEB 90%, #A66BFA 100%);
+}
+
+.aurora-cta {
+  background: linear-gradient(135deg, #FF5B62 0%, #FF9854 55%, #A66BFA 100%);
+  color: #FFFFFF;
+}
+
+.aurora-ai-pill {
+  background: linear-gradient(135deg, rgba(66, 220, 197, 0.14), rgba(66, 189, 235, 0.14), rgba(166, 107, 250, 0.16));
+  border: 1px solid rgba(66, 189, 235, 0.35);
+}
+
+.aurora-text-gradient {
+  background: linear-gradient(135deg, #FF5B62 0%, #FF9854 35%, #42BDEB 72%, #A66BFA 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.aurora-ambient-header {
+  background:
+    radial-gradient(600px circle at 10% 0%, rgba(255, 91, 98, 0.08), transparent 60%),
+    radial-gradient(500px circle at 85% 10%, rgba(66, 189, 235, 0.09), transparent 55%),
+    radial-gradient(450px circle at 50% 100%, rgba(166, 107, 250, 0.07), transparent 60%);
+}
+
+html.dark .aurora-ambient-header {
+  background:
+    radial-gradient(650px circle at 12% 0%, rgba(66, 189, 235, 0.14), transparent 60%),
+    radial-gradient(550px circle at 88% 8%, rgba(166, 107, 250, 0.14), transparent 55%),
+    radial-gradient(450px circle at 50% 100%, rgba(255, 91, 98, 0.09), transparent 60%);
+}
+
+/* Leaflet map container polish */
+.leaflet-container {
+  font-family: inherit;
+  border-radius: 1rem;
+  z-index: 1;
+}
+
+html.dark .leaflet-tile-pane {
+  filter: brightness(0.82) invert(1) contrast(0.92) hue-rotate(200deg) saturate(0.75);
+}
